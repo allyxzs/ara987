@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes, demo e gráfico
+        run: |
+          cargo test
+          cargo build --release
+          chmod +x bin/ara987
+          ./bin/ara987 demo
+          ./bin/ara987 auditar exemplo/decisoes.json
+          ./bin/ara987 contestar D065 dado incorreto
+          ./bin/ara987 grafico /tmp/grafico-987.svg
+          diff assets/grafico.svg /tmp/grafico-987.svg
