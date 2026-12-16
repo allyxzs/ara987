@@ -1,0 +1,98 @@
+[
+  {
+    "id": "E01",
+    "grupo": "Alfa",
+    "aprovado": true,
+    "qualificado": true,
+    "pontuacao": 0.82,
+    "dado_faltante": false
+  },
+  {
+    "id": "E02",
+    "grupo": "Alfa",
+    "aprovado": true,
+    "qualificado": true,
+    "pontuacao": 0.82,
+    "dado_faltante": false
+  },
+  {
+    "id": "E03",
+    "grupo": "Alfa",
+    "aprovado": true,
+    "qualificado": false,
+    "pontuacao": 0.82,
+    "dado_faltante": false
+  },
+  {
+    "id": "E04",
+    "grupo": "Alfa",
+    "aprovado": false,
+    "qualificado": true,
+    "pontuacao": 0.34,
+    "dado_faltante": false
+  },
+  {
+    "id": "E05",
+    "grupo": "Beta",
+    "aprovado": true,
+    "qualificado": true,
+    "pontuacao": 0.82,
+    "dado_faltante": false
+  },
+  {
+    "id": "E06",
+    "grupo": "Beta",
+    "aprovado": false,
+    "qualificado": true,
+    "pontuacao": 0.34,
+    "dado_faltante": false
+  },
+  {
+    "id": "E07",
+    "grupo": "Beta",
+    "aprovado": false,
+    "qualificado": true,
+    "pontuacao": 0.34,
+    "dado_faltante": true
+  },
+  {
+    "id": "E08",
+    "grupo": "Beta",
+    "aprovado": false,
+    "qualificado": false,
+    "pontuacao": 0.34,
+    "dado_faltante": false
+  },
+  {
+    "id": "E09",
+    "grupo": "Gama",
+    "aprovado": true,
+    "qualificado": true,
+    "pontuacao": 0.82,
+    "dado_faltante": false
+  },
+  {
+    "id": "E10",
+    "grupo": "Gama",
+    "aprovado": true,
+    "qualificado": false,
+    "pontuacao": 0.82,
+    "dado_faltante": false
+  },
+  {
+    "id": "E11",
+    "grupo": "Gama",
+    "aprovado": false,
+    "qualificado": false,
+    "pontuacao": 0.34,
+    "dado_faltante": false
+  },
+  {
+    "id": "E12",
+    "grupo": "Gama",
+    "aprovado": true,
+    "qualificado": true,
+    "pontuacao": 0.82,
+    "dado_faltante": false
+  }
+]
