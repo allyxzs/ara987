@@ -1,0 +1,11 @@
+#!/bin/sh
+# Lançador do ARA 987 — usa o binário de release ou compila com cargo.
+# Nenhuma crate externa é baixada.
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara987"
+if [ -x "$BIN" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
