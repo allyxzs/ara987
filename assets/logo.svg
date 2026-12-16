@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="28" fill="#f7f1de"/>
+<rect x="112" y="52" width="16" height="128" fill="#8a6d2f"/>
+<circle cx="120" cy="44" r="15" fill="#c9a227" stroke="#3d3220" stroke-width="4"/>
+<line x1="34" y1="70" x2="206" y2="52" stroke="#3d3220" stroke-width="9" stroke-linecap="round"/>
+<line x1="40" y1="68" x2="14" y2="122" stroke="#3d3220" stroke-width="3"/>
+<line x1="40" y1="68" x2="66" y2="122" stroke="#3d3220" stroke-width="3"/>
+<path d="M6 122 A34 18 0 0 0 74 122 Z" fill="#c9a227" stroke="#3d3220" stroke-width="3"/>
+<line x1="200" y1="53" x2="174" y2="107" stroke="#3d3220" stroke-width="3"/>
+<line x1="200" y1="53" x2="226" y2="107" stroke="#3d3220" stroke-width="3"/>
+<path d="M166 107 A34 18 0 0 0 234 107 Z" fill="#c9a227" stroke="#3d3220" stroke-width="3"/>
+<rect x="70" y="180" width="100" height="16" fill="#3d3220"/>
+<text x="120" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#2b2418">ARA 987</text>
+</svg>

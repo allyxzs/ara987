@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440">
+<rect width="760" height="440" fill="#f4efe3"/>
+<text x="40" y="44" font-family="Georgia,serif" font-size="24" fill="#2b2418">Taxa de aprovação por grupo (simulado)</text>
+<text x="40" y="68" font-family="Georgia,serif" font-size="13" fill="#6b5d43">ARA 987 · Justiça Algorítmica · grupos fictícios · referência 2026-12-16</text>
+<line x1="80" y1="360.0" x2="700" y2="360.0" stroke="#d8cdb2"/>
+<text x="70" y="364.0" text-anchor="end" font-size="12" fill="#6b5d43">0%</text>
+<line x1="80" y1="295.0" x2="700" y2="295.0" stroke="#d8cdb2"/>
+<text x="70" y="299.0" text-anchor="end" font-size="12" fill="#6b5d43">25%</text>
+<line x1="80" y1="230.0" x2="700" y2="230.0" stroke="#d8cdb2"/>
+<text x="70" y="234.0" text-anchor="end" font-size="12" fill="#6b5d43">50%</text>
+<line x1="80" y1="165.0" x2="700" y2="165.0" stroke="#d8cdb2"/>
+<text x="70" y="169.0" text-anchor="end" font-size="12" fill="#6b5d43">75%</text>
+<line x1="80" y1="100.0" x2="700" y2="100.0" stroke="#d8cdb2"/>
+<text x="70" y="104.0" text-anchor="end" font-size="12" fill="#6b5d43">100%</text>
+<rect x="100.0" y="165.0" width="113.7" height="195.0" fill="#8a6d2f" stroke="#2b2418"/>
+<text x="156.8" y="153.0" text-anchor="middle" font-size="15" fill="#2b2418">75.0%</text>
+<text x="156.8" y="384" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#2b2418">Grupo Alfa</text>
+<text x="156.8" y="404" text-anchor="middle" font-size="12" fill="#6b5d43">30 de 40 aprovados</text>
+<rect x="306.7" y="230.0" width="113.7" height="130.0" fill="#5d4a7a" stroke="#2b2418"/>
+<text x="363.5" y="218.0" text-anchor="middle" font-size="15" fill="#2b2418">50.0%</text>
+<text x="363.5" y="384" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#2b2418">Grupo Beta</text>
+<text x="363.5" y="404" text-anchor="middle" font-size="12" fill="#6b5d43">20 de 40 aprovados</text>
+<rect x="513.3" y="178.0" width="113.7" height="182.0" fill="#2f6d5a" stroke="#2b2418"/>
+<text x="570.2" y="166.0" text-anchor="middle" font-size="15" fill="#2b2418">70.0%</text>
+<text x="570.2" y="384" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#2b2418">Grupo Gama</text>
+<text x="570.2" y="404" text-anchor="middle" font-size="12" fill="#6b5d43">28 de 40 aprovados</text>
+<line x1="80" y1="204.0" x2="700" y2="204.0" stroke="#a33327" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="700" y="196.0" text-anchor="end" font-size="12" fill="#a33327">quatro quintos: 60.0%</text>
+</svg>
