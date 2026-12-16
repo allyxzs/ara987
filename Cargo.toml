@@ -1,0 +1,18 @@
+[package]
+name = "ara987"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 987 Justica Algoritmica - auditoria local e simulada de decisoes ficticias, disparidade entre grupos e contestacao, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara987"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara987"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
